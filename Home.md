@@ -44,8 +44,6 @@ Turbo是一款Java实现的轻量级流程引擎，提供“定义流程，执�
 (4)存储层
 
 存储使用关系型数据库，默认为mysql数据库。
-# 项目地址
-github地址：https://github.com/didi/turbo，欢迎使用和Star。
 # 快速开始
 具体的使用方式可参见github的README中的快速开始
 # 后续
