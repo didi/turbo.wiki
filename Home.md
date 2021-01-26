@@ -45,6 +45,6 @@ Turbo是一款Java实现的轻量级流程引擎，提供“定义流程，执�
 
 存储使用关系型数据库，默认为mysql数据库。
 # 快速开始
-具体的使用方式可参见github的README中的[快速开始](https://github.com/didi/turbo#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
+具体的使用方式可参见README中的[快速开始](https://github.com/didi/turbo#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
 # 后续
 目前Turbo已经提供了流程定义与流程执行的核心能力，后续会针对特殊场景诸如并行网关以及子流程等相关功能的支持和完善。同时，也欢迎对Turbo感兴趣的同学参与进来，一起完善和改进。也希望Turbo早日发展成和Activiti比肩的顶级开源项目。
