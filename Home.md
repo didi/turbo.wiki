@@ -49,5 +49,5 @@ Turbo是一款Java实现的轻量级流程引擎，提供了“定义流程，�
 # 后续
 目前Turbo已经提供了流程定义与流程执行的核心能力，后续会针对特殊场景诸如并行网关以及子流程等相关功能的支持和完善。同时，也欢迎对Turbo感兴趣的同学参与进来，一起完善和改进。也希望Turbo早日发展成和Activiti比肩的顶级开源项目。
 # 联系我们
-<img width="216" alt="WX二维码@2x" src="https://user-images.githubusercontent.com/30490037/174770079-00f916dd-4c82-44e8-b0a7-7012936296d2.png">
+<img width="211" alt="WX20220711-115450@2x" src="https://user-images.githubusercontent.com/30490037/178185576-23063cea-9b74-401b-83eb-b76960eacb6a.png">
 
